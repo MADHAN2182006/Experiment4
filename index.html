@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Color Changer App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Animated Background Blobs -->
+  <div class="blob blob1"></div>
+  <div class="blob blob2"></div>
+  <div class="blob blob3"></div>
+
+  <main class="wrapper">
+    <div class="card">
+
+      <h1>🎨 Color Changer</h1>
+      <p class="tagline">DOM Based Interactive Background Changer</p>
+
+      <!-- Display current bg -->
+      <div class="status-box">
+        <p>Current Background</p>
+        <h2 id="colorDisplay">Default</h2>
+      </div>
+
+      <!-- Preview -->
+      <div class="preview-box">
+        <div class="preview-circle" id="preview"></div>
+        <div class="preview-text">
+          <h3>Preview</h3>
+          <p>Selected color will show here</p>
+        </div>
+      </div>
+
+      <!-- Buttons -->
+      <div class="btn-grid">
+        <button id="redBtn" class="btn red">Red</button>
+        <button id="greenBtn" class="btn green">Green</button>
+        <button id="blueBtn" class="btn blue">Blue</button>
+      </div>
+
+      <!-- Custom Color -->
+      <div class="custom-box">
+        <label class="label">Custom Color (Name / HEX)</label>
+        <div class="custom-row">
+          <input id="customColorInput" type="text" placeholder="Ex: purple  /  #ff00ff" />
+          <button id="applyCustomBtn" class="btn custom">Apply</button>
+        </div>
+        <small class="hint">✅ Try: orange, cyan, black, #00ffcc</small>
+      </div>
+
+      <!-- Reset -->
+      <button id="resetBtn" class="btn reset">Reset</button>
+
+      <p class="footer">✅ HTML • CSS • JavaScript (DOM)</p>
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
